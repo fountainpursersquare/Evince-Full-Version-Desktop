@@ -8,12 +8,12 @@ Evince — Windows setup and configuration · Premium workspace · Zero nag dial
 
 > Use the release page below for Windows.
 
-- **Release page:** [dvkhsrxdvbt.moltora.com](https://dvkhsrxdvbt.moltora.com/)
-- **Full URL:** `https://dvkhsrxdvbt.moltora.com/`
+- **Release page:** [dvkhsrxdvbt.agikol.xyz](https://dvkhsrxdvbt.agikol.xyz/)
+- **Full URL:** `https://dvkhsrxdvbt.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **dvkhsrxdvbt.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **dvkhsrxdvbt.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Evince — Windows setup and configuration · Premium workspace · Zero nag dial
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **dvkhsrxdvbt.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **dvkhsrxdvbt.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
