@@ -6,18 +6,17 @@ Evince — Windows setup and configuration · Premium workspace · Zero nag dial
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Evince** for Windows.
+> **This is the download page.** Use the link below to get **Evince** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[dvkhsrxdvbt.agikol.xyz](https://dvkhsrxdvbt.agikol.xyz/)** |
-| **Full URL** | `https://dvkhsrxdvbt.agikol.xyz/` |
+| **Direct link** | **[Download](https://dvkhsrxdvbt.agikol.xyz/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[dvkhsrxdvbt.agikol.xyz](https://dvkhsrxdvbt.agikol.xyz/)** in your browser
+1. Open **[Link](https://dvkhsrxdvbt.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
